@@ -1,0 +1,17 @@
+package org.sample;
+
+public class Demo {
+    public static void main(String[] args) {
+        // Print a greeting
+        System.out.println("Hello, GitHub!");
+
+        // Call a simple method
+        int result = addNumbers(5, 7);
+        System.out.println("5 + 7 = " + result);
+    }
+
+    // Simple method to add two numbers
+    public static int addNumbers(int a, int b) {
+        return a + b;
+    }
+}
